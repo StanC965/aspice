@@ -1,0 +1,19 @@
+site_name: Automotive SPICE PRM and PAM 4.1
+theme:
+  name: material
+nav:
+  - Overview: index.md
+  - 1. Introduction: 01-introduction.md
+  - 2. Statement of compliance: 02-statement-of-compliance.md
+  - 3. Process capability determination: 03-process-capability-determination.md
+  - 4. Process reference model and performance indicators: 04-process-reference-model.md
+  - 5. Process capability levels and process attributes: 05-process-capability-levels.md
+  - Annex A - Conformity statements: annex-a-conformity-statements.md
+  - Annex B - Information item characteristics: annex-b-information-item-characteristics.md
+  - Annex C - Key concepts: annex-c-key-concepts.md
+  - Annex D - Reference standards: annex-d-reference-standards.md
+markdown_extensions:
+  - tables
+  - sane_lists
+  - toc:
+      permalink: true

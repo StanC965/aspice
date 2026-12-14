@@ -1,0 +1,5 @@
+.venv/
+__pycache__/
+*.py[cod]
+automotive-spice-guidelines/site/
+automotive-spice-prm-pam-v41/site/

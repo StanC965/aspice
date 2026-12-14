@@ -1,0 +1,25 @@
+site_name: Automotive SPICE Guidelines
+theme:
+  name: material
+nav:
+  - Overview: index.md
+  - Part 1 - Interpretation and rating guidelines:
+      - 1. Application of interpretation and rating guidelines: 01-application.md
+      - 2. Key concepts and overall guidelines: 02-key-concepts.md
+      - 3. Rating guidelines on process performance: 03-process-performance.md
+      - 4. Rating guidelines on capability level 2: 04-capability-level-2.md
+      - 5. Rating guidelines on capability level 3: 05-capability-level-3.md
+      - 6. Understanding capability level 4: 06-capability-level-4.md
+      - 7. Understanding capability level 5: 07-capability-level-5.md
+  - Part 2 - Guidelines for performing the assessment:
+      - Introduction: part-2-introduction.md
+      - 8. Documented assessment process: 08-assessment-process.md
+      - 9. Improvement process: 09-improvement-process.md
+      - 10. Recommendations for performing an assessment: 10-assessment-recommendations.md
+      - 11. Requirements relating to assessor qualification: 11-assessor-qualification.md
+  - Bibliography: bibliography.md
+markdown_extensions:
+  - tables
+  - sane_lists
+  - toc:
+      permalink: true
